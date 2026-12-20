@@ -22,6 +22,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Business and landing pages](#business-and-landing-pages)
 - [Documentation](#documentation)
 - [Portfolios and resumes](#portfolios-and-resumes)
+- [Shops](#shops)
 - [Contributing](#contributing)
 
 ## Blogs
@@ -43,6 +44,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Fresh](https://github.com/StefMa/hugo-fresh) - Software product landing page with feature sections, pricing and sign-up buttons, on Bulma.
 - [Hugoplate](https://github.com/zeon-studio/hugoplate) - Tailwind CSS starter site with over 15 ready pages, search, dark mode and several languages.
 - [Meghna](https://github.com/themefisher/meghna-hugo) - Dark one-page business site with smooth scrolling, a contact form and a blog.
+- [Merrow](https://github.com/dreamr-design/merrow-hugo) - A luxury real estate brokerage: listings, services, fees.
 - [Universal](https://github.com/devcows/hugo-universal-theme) - Bootstrap company site with a configurable landing page, a blog and a contact form.
 
 ## Documentation
@@ -61,6 +63,11 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Gallery](https://github.com/nicokaiser/hugo-theme-gallery) - Photo albums in a justified grid with a lightbox, a dark look and private albums.
 - [Hugo Profile](https://github.com/gurusabarish/hugo-profile) - Developer portfolio with experience, education, projects and achievements on one page.
 - [Introduction](https://github.com/victoriadrake/hugo-theme-introduction) - Personal page in several languages whose projects open as a photo gallery or pop-ups.
+
+## Shops
+
+- [Anther](https://github.com/dreamr-design/anther-hugo) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-hugo) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
