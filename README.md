@@ -45,6 +45,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Hugoplate](https://github.com/zeon-studio/hugoplate) - Tailwind CSS starter site with over 15 ready pages, search, dark mode and several languages.
 - [Meghna](https://github.com/themefisher/meghna-hugo) - Dark one-page business site with smooth scrolling, a contact form and a blog.
 - [Merrow](https://github.com/dreamr-design/merrow-hugo) - A luxury real estate brokerage: listings, services, fees.
+- [Otterlight](https://github.com/dreamr-design/otterlight-hugo) - A modern dental clinic: calm, friendly, treatment plans.
 - [Universal](https://github.com/devcows/hugo-universal-theme) - Bootstrap company site with a configurable landing page, a blog and a contact form.
 
 ## Documentation
