@@ -46,6 +46,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Meghna](https://github.com/themefisher/meghna-hugo) - Dark one-page business site with smooth scrolling, a contact form and a blog.
 - [Merrow](https://github.com/dreamr-design/merrow-hugo) - A luxury real estate brokerage: listings, services, fees.
 - [Otterlight](https://github.com/dreamr-design/otterlight-hugo) - A modern dental clinic: calm, friendly, treatment plans.
+- [Surgehall](https://github.com/dreamr-design/surgehall-hugo) - A high-energy fitness studio: classes, coaching, memberships.
 - [Universal](https://github.com/devcows/hugo-universal-theme) - Bootstrap company site with a configurable landing page, a blog and a contact form.
 
 ## Documentation
